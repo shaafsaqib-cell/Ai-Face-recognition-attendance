@@ -1,0 +1,9 @@
+# Core project dependencies. Pin tested versions before deployment.
+# opencv-contrib-python includes OpenCV's Facemark LBF API used for eye landmarks.
+opencv-contrib-python>=4.10.0.84
+numpy
+pandas
+matplotlib
+scikit-learn>=1.4
+streamlit
+cryptography
